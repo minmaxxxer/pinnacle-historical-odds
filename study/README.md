@@ -2,6 +2,8 @@
 
 Pinnacle’s first price on a soccer match carries a much bigger margin than it used to. In 2017 that margin averaged 2.66 [2.63, 2.70] percent, in 2025 6.23 [6.16, 6.30]. It rose in all 23 leagues with at least 200 matches in both years, so a changing mix of leagues does not explain it. The closing margin moved less, from 2.43 [2.40, 2.47] to 3.61 [3.56, 3.66].
 
+![Mean opening and closing soccer overround by year, every league we have](margin.svg)
+
 We found this in prices for 343,029 of 374,624 archived matches across 38 leagues and tours, from August 2007 to January 2026. The last price before the start gave a better forecast than the first one in every sport on average, though one season of the NFL or MLB is too short to show it. And when favourites won more often than their prices suggested, part of the difference came from our own arithmetic.
 
 ## Two forecasts for the same game
@@ -39,9 +41,7 @@ At decimal prices of 5.00 and above, the 70,946 soccer quotes included teams and
 
 The excess over one in the reciprocal sum is called the overround. It measures the margin in the posted prices. These records tell us nothing about money changing hands.
 
-![Mean opening and closing soccer overround by year](margin.svg)
-
-In 2025, soccer’s mean opening overround was 6.41 [6.32, 6.52] percent. By the close it was 3.84 [3.74, 3.96] percent. The gap was much narrower in earlier years. We have no timestamps for the opening quotes, so an opening price could have had hours or days to move.
+The first chart follows it in every soccer league we have. In 2025 the opening average was 6.41 [6.32, 6.52] percent, the closing one 3.84 [3.74, 3.96]. We have no timestamps for the opening quotes, so an opening price could have had hours or days to move.
 
 ## When the stands emptied
 

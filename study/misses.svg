@@ -40,19 +40,19 @@ z
     <g id="xtick_1">
      <g id="line2d_1"/>
      <g id="text_1">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="67.658182" y="182.732837" transform="rotate(-0 67.658182 182.732837)">2010</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="67.658182" y="182.732837" transform="rotate(-0 67.658182 182.732837)">2010</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="124.167273" y="182.732837" transform="rotate(-0 124.167273 182.732837)">2015</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="124.167273" y="182.732837" transform="rotate(-0 124.167273 182.732837)">2015</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3"/>
      <g id="text_3">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="180.676364" y="182.732837" transform="rotate(-0 180.676364 182.732837)">2020</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="180.676364" y="182.732837" transform="rotate(-0 180.676364 182.732837)">2020</text>
      </g>
     </g>
    </g>
@@ -60,19 +60,19 @@ z
     <g id="ytick_1">
      <g id="line2d_4"/>
      <g id="text_4">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="162.355277" transform="rotate(-0 40.88 162.355277)">9</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="162.355277" transform="rotate(-0 40.88 162.355277)">9</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_5"/>
      <g id="text_5">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="134.276488" transform="rotate(-0 40.88 134.276488)">12</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="134.276488" transform="rotate(-0 40.88 134.276488)">12</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_6"/>
      <g id="text_6">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="106.197699" transform="rotate(-0 40.88 106.197699)">15</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="106.197699" transform="rotate(-0 40.88 106.197699)">15</text>
      </g>
     </g>
    </g>
@@ -263,7 +263,7 @@ z
     </g>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f7f8fb" x="47.88" y="83.0752" transform="rotate(-0 47.88 83.0752)">NBA  /  points</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #f7f8fb" x="47.88" y="83.0752" transform="rotate(-0 47.88 83.0752)">NBA  /  points</text>
    </g>
   </g>
   <g id="axes_2">
@@ -279,19 +279,19 @@ z
     <g id="xtick_4">
      <g id="line2d_9"/>
      <g id="text_8">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="309.578182" y="182.732837" transform="rotate(-0 309.578182 182.732837)">2010</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="309.578182" y="182.732837" transform="rotate(-0 309.578182 182.732837)">2010</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_10"/>
      <g id="text_9">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="366.087273" y="182.732837" transform="rotate(-0 366.087273 182.732837)">2015</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="366.087273" y="182.732837" transform="rotate(-0 366.087273 182.732837)">2015</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11"/>
      <g id="text_10">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="422.596364" y="182.732837" transform="rotate(-0 422.596364 182.732837)">2020</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="422.596364" y="182.732837" transform="rotate(-0 422.596364 182.732837)">2020</text>
      </g>
     </g>
    </g>
@@ -299,19 +299,19 @@ z
     <g id="ytick_4">
      <g id="line2d_12"/>
      <g id="text_11">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="167.171598" transform="rotate(-0 282.8 167.171598)">8</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="167.171598" transform="rotate(-0 282.8 167.171598)">8</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_13"/>
      <g id="text_12">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="136.982458" transform="rotate(-0 282.8 136.982458)">10</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="136.982458" transform="rotate(-0 282.8 136.982458)">10</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_14"/>
      <g id="text_13">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="106.793317" transform="rotate(-0 282.8 106.793317)">12</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="106.793317" transform="rotate(-0 282.8 106.793317)">12</text>
      </g>
     </g>
    </g>
@@ -476,7 +476,7 @@ L 467.803636 136.678824
     </g>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f7f8fb" x="289.8" y="83.0752" transform="rotate(-0 289.8 83.0752)">NFL  /  points</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #f7f8fb" x="289.8" y="83.0752" transform="rotate(-0 289.8 83.0752)">NFL  /  points</text>
    </g>
   </g>
   <g id="axes_3">
@@ -492,19 +492,19 @@ z
     <g id="xtick_7">
      <g id="line2d_17"/>
      <g id="text_15">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="104.792727" y="348.865637" transform="rotate(-0 104.792727 348.865637)">2015</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="104.792727" y="348.865637" transform="rotate(-0 104.792727 348.865637)">2015</text>
      </g>
     </g>
     <g id="xtick_8">
      <g id="line2d_18"/>
      <g id="text_16">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="165.338182" y="348.865637" transform="rotate(-0 165.338182 348.865637)">2020</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="165.338182" y="348.865637" transform="rotate(-0 165.338182 348.865637)">2020</text>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_19"/>
      <g id="text_17">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="225.883636" y="348.865637" transform="rotate(-0 225.883636 348.865637)">2025</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="225.883636" y="348.865637" transform="rotate(-0 225.883636 348.865637)">2025</text>
      </g>
     </g>
    </g>
@@ -512,19 +512,19 @@ z
     <g id="ytick_7">
      <g id="line2d_20"/>
      <g id="text_18">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="337.688149" transform="rotate(-0 40.88 337.688149)">3.0</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="337.688149" transform="rotate(-0 40.88 337.688149)">3.0</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_21"/>
      <g id="text_19">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="309.176113" transform="rotate(-0 40.88 309.176113)">3.3</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="309.176113" transform="rotate(-0 40.88 309.176113)">3.3</text>
      </g>
     </g>
     <g id="ytick_9">
      <g id="line2d_22"/>
      <g id="text_20">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="40.88" y="280.664076" transform="rotate(-0 40.88 280.664076)">3.6</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="40.88" y="280.664076" transform="rotate(-0 40.88 280.664076)">3.6</text>
      </g>
     </g>
    </g>
@@ -681,7 +681,7 @@ L 225.883636 284.782933
     </g>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f7f8fb" x="47.88" y="249.208" transform="rotate(-0 47.88 249.208)">MLB  /  runs</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #f7f8fb" x="47.88" y="249.208" transform="rotate(-0 47.88 249.208)">MLB  /  runs</text>
    </g>
   </g>
   <g id="axes_4">
@@ -697,25 +697,25 @@ z
     <g id="xtick_10">
      <g id="line2d_25"/>
      <g id="text_22">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="308.871818" y="348.865637" transform="rotate(-0 308.871818 348.865637)">2010</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="308.871818" y="348.865637" transform="rotate(-0 308.871818 348.865637)">2010</text>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_26"/>
      <g id="text_23">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="361.849091" y="348.865637" transform="rotate(-0 361.849091 348.865637)">2015</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="361.849091" y="348.865637" transform="rotate(-0 361.849091 348.865637)">2015</text>
      </g>
     </g>
     <g id="xtick_12">
      <g id="line2d_27"/>
      <g id="text_24">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="414.826364" y="348.865637" transform="rotate(-0 414.826364 348.865637)">2020</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="414.826364" y="348.865637" transform="rotate(-0 414.826364 348.865637)">2020</text>
      </g>
     </g>
     <g id="xtick_13">
      <g id="line2d_28"/>
      <g id="text_25">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0ccda" x="467.803636" y="348.865637" transform="rotate(-0 467.803636 348.865637)">2025</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: middle; fill: #c0ccda" x="467.803636" y="348.865637" transform="rotate(-0 467.803636 348.865637)">2025</text>
      </g>
     </g>
    </g>
@@ -723,19 +723,19 @@ z
     <g id="ytick_10">
      <g id="line2d_29"/>
      <g id="text_26">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="333.588568" transform="rotate(-0 282.8 333.588568)">1.6</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="333.588568" transform="rotate(-0 282.8 333.588568)">1.6</text>
      </g>
     </g>
     <g id="ytick_11">
      <g id="line2d_30"/>
      <g id="text_27">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="302.62235" transform="rotate(-0 282.8 302.62235)">2.0</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="302.62235" transform="rotate(-0 282.8 302.62235)">2.0</text>
      </g>
     </g>
     <g id="ytick_12">
      <g id="line2d_31"/>
      <g id="text_28">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f7f8fb" x="282.8" y="271.656133" transform="rotate(-0 282.8 271.656133)">2.4</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: end; fill: #f7f8fb" x="282.8" y="271.656133" transform="rotate(-0 282.8 271.656133)">2.4</text>
      </g>
     </g>
    </g>
@@ -908,23 +908,23 @@ L 467.803636 314.272036
     </g>
    </g>
    <g id="text_29">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f7f8fb" x="289.8" y="249.208" transform="rotate(-0 289.8 249.208)">NHL  /  goals</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #f7f8fb" x="289.8" y="249.208" transform="rotate(-0 289.8 249.208)">NHL  /  goals</text>
    </g>
   </g>
   <g id="text_30">
-   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f7f8fb" x="22.68" y="23.579063" transform="rotate(-0 22.68 23.579063)">How far did final scores miss the line?</text>
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #f7f8fb" x="22.68" y="23.579063" transform="rotate(-0 22.68 23.579063)">How far did final scores miss the line?</text>
   </g>
   <g id="text_31">
-   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c0ccda" x="22.68" y="42.359375" transform="rotate(-0 22.68 42.359375)">Mean absolute error  ·  season start year  ·  separate vertical scales</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #c0ccda" x="22.68" y="42.359375" transform="rotate(-0 22.68 42.359375)">Mean absolute error  ·  season start year  ·  separate vertical scales</text>
   </g>
   <g id="text_32">
-   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c0ccda" x="22.68" y="389.981406" transform="rotate(-0 22.68 389.981406)">Shading shows 95% intervals by day. The last seasons can be partial.</text>
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #c0ccda" x="22.68" y="389.981406" transform="rotate(-0 22.68 389.981406)">Shading shows 95% intervals by day. The last seasons can be partial.</text>
   </g>
   <g id="text_33">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53e0ce" x="22.68" y="63.959375" transform="rotate(-0 22.68 63.959375)">●  Spread</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #53e0ce" x="22.68" y="63.959375" transform="rotate(-0 22.68 63.959375)">●  Spread</text>
   </g>
   <g id="text_34">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffbe76" x="241.92" y="63.959375" transform="rotate(-0 241.92 63.959375)">●  Total</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Verdana, Arial, sans-serif; text-anchor: start; fill: #ffbe76" x="241.92" y="63.959375" transform="rotate(-0 241.92 63.959375)">●  Total</text>
   </g>
  </g>
  <defs>
